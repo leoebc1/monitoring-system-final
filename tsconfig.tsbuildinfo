@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/dashboardstats.tsx","./src/components/reportcard.tsx","./src/components/reportlist.tsx","./src/services/firebase.ts","./src/types/index.ts","./src/utils/formatters.ts","./src/utils/mockdata.ts"],"errors":true,"version":"5.9.3"}
